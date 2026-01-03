@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gmail Clone</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-left">
+                <span class="material-icons menu-icon">menu</span>
+                <img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_92x30dp.png" alt="Gmail Logo" class="logo">
+                <span class="gmail-text">Gmail</span>
+            </div>
+            <div class="header-middle">
+                <div class="search-bar">
+                    <span class="material-icons search-icon">search</span>
+                    <input type="text" placeholder="Search mail">
+                    <span class="material-icons filter-icon">tune</span>
+                </div>
+            </div>
+            <div class="header-right">
+                <span class="material-icons">help_outline</span>
+                <span class="material-icons">settings</span>
+                <span class="material-icons">apps</span>
+                <div class="profile">G</div>
+            </div>
+        </header>
+
+        <div class="main">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <button class="compose-btn">
+                    <span class="material-icons">edit</span> Compose
+                </button>
+                <ul class="menu">
+                    <li class="active"><span class="material-icons">inbox</span> Inbox</li>
+                    <li><span class="material-icons">star_border</span> Starred</li>
+                    <li><span class="material-icons">schedule</span> Snoozed</li>
+                    <li><span class="material-icons">send</span> Sent</li>
+                    <li><span class="material-icons">drafts</span> Drafts</li>
+                    <li><span class="material-icons">label_important</span> Important</li>
+                    <li><span class="material-icons">chat</span> Chats</li>
+                    <li><span class="material-icons">schedule_send</span> Scheduled</li>
+                    <li><span class="material-icons">all_inbox</span> All Mail</li>
+                    <li><span class="material-icons">error</span> Spam</li>
+                    <li><span class="material-icons">delete</span> Trash</li>
+                </ul>
+            </aside>
+
+            <!-- Inbox Area -->
+            <section class="inbox">
+                <div class="tabs">
+                    <div class="tab active">Primary</div>
+                    <div class="tab">Promotions</div>
+                    <div class="tab">Social</div>
+                </div>
+                <div class="email-list">
+                    <div class="email-row unread">
+                        <input type="checkbox">
+                        <span class="material-icons star">star_border</span>
+                        <span class="sender">GitHub</span>
+                        <span class="subject">New update available</span>
+                        <span class="preview">- Check out the latest features!</span>
+                        <span class="date">Jan 2</span>
+                    </div>
+                    <div class="email-row">
+                        <input type="checkbox">
+                        <span class="material-icons star">star_border</span>
+                        <span class="sender">LinkedIn</span>
+                        <span class="subject">Connection request</span>
+                        <span class="preview">- John Doe wants to connect</span>
+                        <span class="date">Jan 1</span>
+                    </div>
+                    <!-- Add more email rows as needed -->
+                </div>
+            </section>
+        </div>
+    </div>
+</body>
+</html>
